@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lab 5</title>
+
+  <link rel="stylesheet" href="./css/bootstrap.css" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+  <header class="border-bottom">
+    <div class="container py-3">
+      <div class="d-flex justify-content-between align-items-center">
+        <h1 class="h2 m-0">Animals</h1>
+
+        <div class="btn-group" role="group">
+          <button class="btn btn-secondary btn-sm" type="button" data-bs-theme-value="dark">Dark</button>
+          <button class="btn btn-light btn-sm" type="button" data-bs-theme-value="light">Light</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="py-4">
+    <div class="container">
+
+      <!-- Search + Nav (same grid as cards) -->
+      <div class="row align-items-center g-3 mb-4">
+        <!-- same width as ONE card -->
+        <div class="col-12 col-md-4">
+          <input type="text" class="form-control" placeholder="Search Animals" aria-label="Search Animals">
+        </div>
+
+        <!-- same width as TWO cards -->
+        <div class="col-12 col-md-8">
+          <ul class="nav justify-content-md-end gap-3">
+            <li class="nav-item"><a class="nav-link" href="#">Adaptations</a></li>
+            <li class="nav-item">
+              <a class="nav-link active btn btn-primary text-white px-3 py-1" href="#">Behavior</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#">Conservation</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Diversity</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Cards row (same columns as top row) -->
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <div class="card p-4 h-100 text-center shadow-sm">
+            <div class="circle-wrap mx-auto mb-3">
+              <img src="./pics/penguins.jpg" alt="Penguins" class="circle-img">
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-4">
+          <div class="card p-4 h-100 text-center shadow-sm">
+            <div class="circle-wrap mx-auto mb-3">
+              <img src="./pics/cat.jpg" alt="Cats" class="circle-img">
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-4">
+          <div class="card p-4 h-100 text-center shadow-sm">
+            <div class="circle-wrap mx-auto mb-3">
+              <img src="./pics/puppies.webp" alt="Puppies" class="circle-img">
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="./js/bootstrap.bundle.min.js"></script>
+  <script src="./js/darkmodetoggle.js"></script>
+  <script src="./js/script.js"></script>
+</body>
+</html>
