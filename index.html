@@ -24,57 +24,69 @@
   </header>
 
   <main class="py-4">
-    <div class="container">
+  <div class="container">
 
-      <!-- Search + Nav (same grid as cards) -->
-      <div class="row align-items-center g-3 mb-4">
-        <!-- same width as ONE card -->
-        <div class="col-12 col-md-4">
-          <input type="text" class="form-control" placeholder="Search Animals" aria-label="Search Animals">
-        </div>
+    <!-- Top row: Search + Nav -->
+    <div class="row align-items-center mb-4">
+      
+      <!-- Search (left side) -->
+      <div class="col-md-4">
+        <input type="text" class="form-control" placeholder="Search Animals">
+      </div>
 
-        <!-- same width as TWO cards -->
-        <div class="col-12 col-md-8">
-          <ul class="nav justify-content-md-end gap-3">
-            <li class="nav-item"><a class="nav-link" href="#">Adaptations</a></li>
-            <li class="nav-item">
-              <a class="nav-link active btn btn-primary text-white px-3 py-1" href="#">Behavior</a>
-            </li>
-            <li class="nav-item"><a class="nav-link" href="#">Conservation</a></li>
-            <li class="nav-item"><a class="nav-link" href="#">Diversity</a></li>
-          </ul>
+      <!-- Nav links (right side) -->
+      <div class="col-md-8">
+        <ul class="nav justify-content-end gap-3">
+          <li class="nav-item">
+            <a class="nav-link" href="#">Adaptations</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active btn btn-primary text-white px-3 py-1" href="#">
+              Behavior
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Conservation</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Diversity</a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Bottom row: Pictures -->
+    <div class="row g-4 text-center">
+
+      <div class="col-md-4">
+        <div class="card p-4 h-100">
+          <div class="circle-wrap mx-auto">
+            <img src="./pics/penguins.jpg" class="circle-img">
+          </div>
         </div>
       </div>
 
-      <!-- Cards row (same columns as top row) -->
-      <div class="row g-4">
-        <div class="col-12 col-md-4">
-          <div class="card p-4 h-100 text-center shadow-sm">
-            <div class="circle-wrap mx-auto mb-3">
-              <img src="./pics/penguins.jpg" alt="Penguins" class="circle-img">
-            </div>
+      <div class="col-md-4">
+        <div class="card p-4 h-100">
+          <div class="circle-wrap mx-auto">
+            <img src="./pics/cat.jpg" class="circle-img">
           </div>
         </div>
+      </div>
 
-        <div class="col-12 col-md-4">
-          <div class="card p-4 h-100 text-center shadow-sm">
-            <div class="circle-wrap mx-auto mb-3">
-              <img src="./pics/cat.jpg" alt="Cats" class="circle-img">
-            </div>
-          </div>
-        </div>
-
-        <div class="col-12 col-md-4">
-          <div class="card p-4 h-100 text-center shadow-sm">
-            <div class="circle-wrap mx-auto mb-3">
-              <img src="./pics/puppies.webp" alt="Puppies" class="circle-img">
-            </div>
+      <div class="col-md-4">
+        <div class="card p-4 h-100">
+          <div class="circle-wrap mx-auto">
+            <img src="./pics/puppies.webp" class="circle-img">
           </div>
         </div>
       </div>
 
     </div>
-  </main>
+
+  </div>
+</main>
 
   <script src="./js/bootstrap.bundle.min.js"></script>
   <script src="./js/darkmodetoggle.js"></script>
